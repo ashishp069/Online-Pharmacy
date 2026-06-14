@@ -73,6 +73,7 @@ const updateNote = async (req, res) => {
 const deleteNote = async (req, res) => {
   const note = await Note.findByIdAndDelete(req.params.id);
 
+  
   if (!note) {
     return res.status(404).json({
       success: false,
